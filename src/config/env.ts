@@ -4,7 +4,12 @@ export const env = {
   port: Number(process.env.PORT ?? 4000),
   frontendUrl: process.env.FRONTEND_URL ?? 'http://localhost:5175',
   jwtSecret: process.env.JWT_SECRET ?? '',
-  databaseUrl: process.env.DATABASE_URL ?? '',
+  // El único usuario del tablero (se carga con: npm run usuario)
+  usuario: {
+    username: process.env.TABLERO_USUARIO ?? '',
+    nombre: process.env.TABLERO_NOMBRE ?? '',
+    passwordHash: process.env.TABLERO_PASSWORD_HASH ?? '',
+  },
   wordpressUrl: process.env.WORDPRESS_URL ?? 'https://dipec.jujuy.gob.ar',
   isProduction: process.env.NODE_ENV === 'production',
 

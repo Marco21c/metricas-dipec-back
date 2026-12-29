@@ -10,7 +10,7 @@ import { usuarioDeTokenService } from '../services/usuario.service'
 
 const INTERVALO_RESUMEN = 60 * 1000 // 1 minuto
 const INTERVALO_EN_VIVO = 30 * 1000 // 30 segundos
-// Cada cuánto se vuelve a comprobar que la sesión siga valiendo (usuario desactivado, contraseña cambiada)
+// Cada cuánto se vuelve a comprobar que la sesión siga valiendo (usuario quitado, contraseña cambiada)
 const REVISAR_SESION = 5 * 60 * 1000
 
 const salaResumen = (dias: DiasPeriodo) => `resumen:${dias}`

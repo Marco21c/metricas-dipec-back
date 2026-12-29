@@ -297,5 +297,74 @@
     "lat": -34.8201576,
     "lng": -58.2305047
   },
-  "kashgar prefecture|xinjiang|china": null
+  "kashgar prefecture|xinjiang|china": null,
+  "beijing|beijing|china": {
+    "lat": 39.9145299,
+    "lng": 116.3553958
+  },
+  "weihai|shandong|china": {
+    "lat": 37.5120997,
+    "lng": 122.1152599
+  },
+  "chicago|illinois|united states": {
+    "lat": 41.8755616,
+    "lng": -87.6244212
+  },
+  "frankfurt am main|hessen|germany": {
+    "lat": 50.1106444,
+    "lng": 8.6820917
+  },
+  "puteaux|ile-de-france|france": {
+    "lat": 48.8841522,
+    "lng": 2.2368863
+  },
+  "waukesha|wisconsin|united states": {
+    "lat": 43.0115598,
+    "lng": -88.2316352
+  },
+  "eccleshall|england|united kingdom": {
+    "lat": 52.858059,
+    "lng": -2.2511202
+  },
+  "hong kong|(not set)|hong kong": null,
+  "toronto|ontario|canada": {
+    "lat": 43.6534817,
+    "lng": -79.3839347
+  },
+  "boardman|oregon|united states": {
+    "lat": 45.839855,
+    "lng": -119.700583
+  },
+  "la serena|coquimbo|chile": {
+    "lat": -29.902705,
+    "lng": -71.2519575
+  },
+  "tallahassee|florida|united states": {
+    "lat": 30.4380832,
+    "lng": -84.2809332
+  },
+  "florida oeste|buenos aires province|argentina": {
+    "lat": -34.5387664,
+    "lng": -58.5144051
+  },
+  "london|england|united kingdom": {
+    "lat": 51.5074456,
+    "lng": -0.1277653
+  },
+  "des moines|iowa|united states": {
+    "lat": 41.5868654,
+    "lng": -93.6249494
+  },
+  "fremont|california|united states": {
+    "lat": 37.5482697,
+    "lng": -121.988571
+  },
+  "general rodriguez|buenos aires province|argentina": {
+    "lat": -34.6082302,
+    "lng": -58.9522206
+  },
+  "moses lake|washington|united states": {
+    "lat": 47.1301417,
+    "lng": -119.278077
+  }
 }

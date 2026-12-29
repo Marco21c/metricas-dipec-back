@@ -9,7 +9,7 @@
     "start": "node --env-file .env dist/index.js",
     "typecheck": "tsc --noEmit",
     "cargar-credenciales": "tsx scripts/cargar-credenciales.ts",
-    "usuarios": "tsx --env-file .env scripts/usuarios.ts"
+    "usuario": "tsx scripts/usuario.ts"
   },
   "keywords": [],
   "author": "",
@@ -25,8 +25,6 @@
     "express-rate-limit": "^8.7.1",
     "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.3",
-    "pg": "^8.23.1",
-    "sequelize": "^6.37.8",
     "socket.io": "^4.8.4"
   },
   "devDependencies": {
@@ -36,7 +34,6 @@
     "@types/express": "^4.17.25",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^26.6.5",
-    "@types/pg": "^8.23.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   }

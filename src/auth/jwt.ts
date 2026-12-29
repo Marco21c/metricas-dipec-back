@@ -3,8 +3,8 @@ import type { CookieOptions } from 'express'
 import { env } from '../config/env'
 
 export interface DatosToken {
-  sub: string // id del usuario
-  tv: number // token_version: si cambia en la base, la sesión deja de valer
+  sub: string // usuario
+  tv: string // versión de la contraseña: si se cambia, la sesión deja de valer
   exp?: number
 }
 
